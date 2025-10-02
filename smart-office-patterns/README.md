@@ -164,16 +164,4 @@ The application has been thoroughly tested with various scenarios including:
 - Error conditions and edge cases
 - Concurrent access scenarios
 
-## Future Enhancements
 
-The architecture supports easy addition of:
-- User authentication system
-- Email/SMS notifications
-- Room usage statistics
-- Database persistence
-- Web-based interface
-- Additional room control systems
-
-## License
-
-This project is developed as a programming exercise demonstrating Java best practices and design patterns.
